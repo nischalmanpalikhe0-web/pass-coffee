@@ -1,0 +1,8 @@
+node_modules/
+client/dist/
+.next/
+.env
+.env*.local
+server/.env
+npm-debug.log*
+.vercel
